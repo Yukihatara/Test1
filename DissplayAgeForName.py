@@ -2,5 +2,6 @@ from DisplayName import displayName
 
 Name = displayName()
 
-if Name == 'Yukihatara':
-    print('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA')
+if Name == 'CATS':
+    print('AAAAAAAAABBBBBBBAAAAA')
+    
