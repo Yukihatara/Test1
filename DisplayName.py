@@ -1,6 +1,6 @@
 def displayName():
     
-    print('Hello World')
+    print('No Hello World')
     
     print('-> Please enter your name')
     
@@ -9,5 +9,5 @@ def displayName():
     return name
 
 
-print(f"- {displayName()}")
+print(f"- No{displayName()}")
 print('-------')
